@@ -1,2 +1,2 @@
-# first-commit
-Pushing a local Git commit from your machine to a GitHub repository.
+# Hello — first commit
+This is my first commit for era.guild.xyz verification.
